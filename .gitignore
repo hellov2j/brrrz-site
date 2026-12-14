@@ -1,0 +1,11 @@
+node_modules/
+dist/
+_mockup/node_modules/
+blender/tools/node_modules/
+blender/renders/
+site/server/data/
+*.blend
+*.blend1
+.shots/
+.taste-skill/
+release/

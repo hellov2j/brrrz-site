@@ -1,0 +1,13 @@
+# Render.com blueprint: New > Blueprint > pick this repo. Free Node web service.
+services:
+  - type: web
+    name: brrrz
+    runtime: node
+    plan: free
+    rootDir: site
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/menu
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
